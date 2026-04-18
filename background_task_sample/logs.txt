@@ -1,0 +1,6 @@
+User created: 1
+Fetched all users
+Fetched user: 1
+Updated user 1: Dharshini->Chandy, dharshini.softsuave@gmail.com->chan@gmail.com
+Deleted user: 1
+User created: 1
